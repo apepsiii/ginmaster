@@ -152,7 +152,26 @@ Follow the pattern in `modules/auth/`:
 | Config      | `godotenv`                              |
 | UI          | Meridian dashboard template (Stisla)    |
 
+## Credits
+
+This boilerplate is built on top of several open-source projects:
+
+- **[Stisla](https://stisla.dev/)** ([GitHub](https://github.com/stisla/stisla)) — Bootstrap-based
+  admin template framework by [Nauval](https://nauv.al). The Meridian dashboard template included
+  in this project is built on Stisla.
+- **[Meridian](https://github.com/stisla/meridian)** — Dashboard template variant built on Stisla,
+  designed by Nauval at Kredibel. See `BASE/meridian/NOTICE` for full attribution.
+- **[Gin](https://gin-gonic.com/)** ([GitHub](https://github.com/gin-gonic/gin)) — HTTP web framework
+  written in Go.
+- **[GORM](https://gorm.io/)** ([GitHub](https://github.com/go-gorm/gorm)) — ORM library for Go.
+- **[glebarez/sqlite](https://github.com/glebarez/sqlite)** — Pure-Go SQLite driver for GORM
+  (no CGO required).
+- **[golang-jwt](https://github.com/golang-jwt/jwt)** — JWT implementation for Go.
+- **[godotenv](https://github.com/joho/godotenv)** — `.env` file loader for Go.
+- Icons by [Solar](https://icon-sets.iconify.design/solar/) (480 Design), licensed under CC BY 4.0,
+  baked inline as SVG.
+
 ## License
 
-This project uses the [Meridian](https://github.com/stisla/meridian) dashboard template
-by Nauval, which is built on Stisla. See `BASE/meridian/NOTICE` for attribution.
+The Meridian template and Stisla framework retain their respective licenses
+(see `BASE/meridian/NOTICE`). All other code in this boilerplate is provided as-is.
